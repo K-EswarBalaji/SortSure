@@ -19,3 +19,6 @@ data/results_*/*
 !data/results_*/*.json
 !data/results_*/confusion.png
 !data/results_*/training.png
+
+# project PDFs stay local
+*.pdf

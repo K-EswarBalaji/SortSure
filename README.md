@@ -91,9 +91,7 @@ The answers to the questions were filled in from the type of object, not collect
 | [web](web) | The website, the question logic, the bin rules and the trained model |
 | [ml](ml) | Scripts that collect photos, train the model and export it |
 | [data](data) | Test results and the Colab training notebook |
-| [docs](docs) | Screenshots and the source of the PDFs |
-
-For more detail, read the [project design](SortSure_Project_Design.pdf) or the [step-by-step guide](SortSure_Step_by_Step.pdf).
+| [docs](docs) | Screenshots and the source files of the project documents |
 
 ## Photo sources
 
