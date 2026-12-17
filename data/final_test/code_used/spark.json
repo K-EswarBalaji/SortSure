@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "note": "Starting values from the design. Battery chances and answer rates are assumptions until the final test; thresholds are tuned on validation photos only (ml/tune_spark.py).",
+  "batteryChance": {
+    "battery": 1.0,
+    "remote_control": 0.98,
+    "headphones": 0.5,
+    "computer_mouse": 0.5,
+    "toy": 0.4,
+    "toothbrush": 0.3,
+    "trash": 0.05,
+    "plastic": 0.02,
+    "metal": 0.02,
+    "paper": 0.01,
+    "cardboard": 0.01,
+    "glass": 0.01,
+    "food_waste": 0.01
+  },
+  "thresholds": {
+    "warn": 0.9,
+    "clear": 0.03,
+    "warnAfterQuestions": 0.05,
+    "maxQuestions": 3,
+    "unknown": 0.4
+  },
+  "questions": [
+    {
+      "id": "charge",
+      "text": "Does it charge, or does it take batteries?",
+      "yesIfBattery": 0.95,
+      "yesIfNoBattery": 0.03
+    },
+    {
+      "id": "active",
+      "text": "Does it light up, vibrate, make a sound or move by itself?",
+      "yesIfBattery": 0.85,
+      "yesIfNoBattery": 0.03,
+      "byClass": { "toy": { "yesIfNoBattery": 0.1 } }
+    },
+    {
+      "id": "cable",
+      "text": "Does it work without a cable?",
+      "onlyFor": ["headphones", "computer_mouse"],
+      "yesIfBattery": 0.95,
+      "yesIfNoBattery": 0.03
+    },
+    {
+      "id": "parts",
+      "text": "Can you see a battery cover, a charging port or an on/off switch?",
+      "yesIfBattery": 0.9,
+      "yesIfNoBattery": 0.05
+    }
+  ],
+  "finalCheck": {
+    "text": "Before you bin it: is it a battery, or does it light up, make a sound, move, heat up or charge?",
+    "skipForFood": true
+  }
+}

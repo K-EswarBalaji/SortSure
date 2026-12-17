@@ -1,0 +1,29 @@
+# photos of other objects that also show one of the 13 types; checked by eye on 14 December 2026
+handbag/coco_120360.jpg  # plastic bag
+handbag/coco_214524.jpg  # paper bag
+hat/oi_b75bc1b61ca8615f.jpg  # doll
+keyboard/coco_236596.jpg  # drink can
+keyboard/coco_313603.jpg  # headphones
+keyboard/coco_319228.jpg  # loose battery
+keyboard/coco_399353.jpg  # drink can
+keyboard/coco_504486.jpg  # paper
+keyboard/etid_03d955e6.jpg  # computer mouse
+keyboard/etid_b4efcd79.jpg  # computer mouse
+keyboard/etid_bbae7fe8.jpg  # computer mouse
+laptop/coco_478798.jpg  # toy
+oven/coco_347203.jpg  # food
+oven/coco_41018.jpg  # food
+oven/coco_443820.jpg  # food
+oven/coco_493849.jpg  # food
+oven/coco_579276.jpg  # food
+picture_frame/oi_2770c667b26f8bca.jpg  # newspaper
+picture_frame/oi_27c72d848f4d8df8.jpg  # paper
+picture_frame/oi_6ce9ff8830c8d999.jpg  # paper
+picture_frame/oi_7f1d6afc1442662b.jpg  # paper
+picture_frame/oi_899e72fcf9028410.jpg  # paper
+picture_frame/oi_b631a90c7afef501.jpg  # paper
+picture_frame/oi_b678974e5e218d08.jpg  # paper
+refrigerator/coco_112320.jpg  # drawing on paper
+skateboard/coco_179180.jpg  # toy figure
+toilet/coco_279463.jpg  # magazine
+tv/coco_80566.jpg  # toy

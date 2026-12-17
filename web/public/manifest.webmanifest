@@ -1,0 +1,11 @@
+{
+  "name": "SortSure",
+  "short_name": "SortSure",
+  "description": "Find the right bin for any waste item from a photo or its name, with a check for hidden batteries.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3faf6",
+  "theme_color": "#14532d",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

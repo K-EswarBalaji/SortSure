@@ -1,0 +1,195 @@
+{
+  "place": "All India",
+  "source": "Solid Waste Management Rules, 2026; CPHEEO Guidelines for Source Segregation, September 2026; E-Waste (Management) Rules, 2022; Battery Waste Management Rules, 2022",
+  "last_checked": "Checked against the national rules on 14 December 2026; your city's rules may differ",
+  "streams": {
+    "wet": {
+      "name": "Wet waste",
+      "colour": "#2e7d32",
+      "bin": "Green bin",
+      "about": "Food scraps, peels and other kitchen waste that rots.",
+      "ask": "Does it rot?",
+      "examples": [
+        "Fruit and vegetable peels",
+        "leftover food",
+        "tea leaves",
+        "eggshells",
+        "flowers"
+      ]
+    },
+    "dry": {
+      "name": "Dry waste",
+      "colour": "#1565c0",
+      "bin": "Blue bin",
+      "about": "Clean, dry paper, cardboard, plastic, glass and metal.",
+      "ask": "Is it clean, dry and not dangerous?",
+      "examples": [
+        "Plastic bottles",
+        "cardboard boxes",
+        "newspapers",
+        "glass jars",
+        "cans",
+        "old clothes"
+      ]
+    },
+    "sanitary": {
+      "name": "Sanitary waste",
+      "colour": "#c62828",
+      "bin": "Wrapped, in a red or separate bin",
+      "about": "Used diapers, sanitary pads and similar items.",
+      "ask": "Was it used on the body?",
+      "examples": [
+        "Diapers",
+        "sanitary pads",
+        "used bandages",
+        "used tissues"
+      ]
+    },
+    "special": {
+      "name": "Special care waste",
+      "colour": "#b45309",
+      "bin": "Keep in a separate box, not a bin",
+      "about": "Batteries, bulbs, medicines, blades, spray cans, paint and chemical containers.",
+      "ask": "Could it cut, poison or catch fire?",
+      "examples": [
+        "Loose batteries",
+        "medicines",
+        "bulbs",
+        "blades",
+        "spray cans",
+        "paint tins"
+      ]
+    },
+    "ewaste": {
+      "name": "E-waste",
+      "colour": "#5b4b8a",
+      "bin": "Keep separate, not in a bin",
+      "about": "Electronics, chargers, cables and earphones.",
+      "ask": "Does it use electricity?",
+      "examples": [
+        "Phones",
+        "chargers",
+        "earphones",
+        "remotes",
+        "toys with lights"
+      ]
+    },
+    "building": {
+      "name": "Building waste",
+      "colour": "#5d4037",
+      "bin": "Keep separate, not in a bin",
+      "about": "Waste from building or repair work. Ask your city or town office where to take it.",
+      "ask": "Is it from building or repair work?",
+      "examples": [
+        "Bricks",
+        "concrete",
+        "tiles",
+        "sand",
+        "plaster"
+      ]
+    }
+  },
+  "classes": {
+    "paper": {
+      "stream": "dry",
+      "steps": [
+        "Keep it clean and dry",
+        "Remove any food first"
+      ]
+    },
+    "cardboard": {
+      "stream": "dry",
+      "steps": [
+        "Flatten the box",
+        "Keep it dry",
+        "Remove any food first"
+      ]
+    },
+    "plastic": {
+      "stream": "dry",
+      "steps": [
+        "Empty and rinse it",
+        "Squash bottles to save space"
+      ]
+    },
+    "glass": {
+      "stream": "dry",
+      "steps": [
+        "Empty and rinse it",
+        "Broken glass: wrap it, label it 'sharp' and keep it with special care waste"
+      ]
+    },
+    "metal": {
+      "stream": "dry",
+      "steps": [
+        "Empty and rinse cans",
+        "Spray cans are special care waste"
+      ]
+    },
+    "food_waste": {
+      "stream": "wet",
+      "steps": [
+        "Remove any plastic packaging",
+        "Compost it if you can"
+      ]
+    },
+    "trash": {
+      "stream": "dry",
+      "steps": [
+        "Mixed packets and wrappers go in dry waste",
+        "Used tissues and masks go with sanitary waste"
+      ]
+    },
+    "battery": {
+      "stream": "special",
+      "steps": [
+        "Hand it over separately from other waste"
+      ]
+    },
+    "remote_control": {
+      "stream": "ewaste",
+      "steps": [
+        "Give it to an e-waste collector"
+      ]
+    },
+    "headphones": {
+      "stream": "ewaste",
+      "steps": [
+        "Give them to an e-waste collector"
+      ]
+    },
+    "computer_mouse": {
+      "stream": "ewaste",
+      "steps": [
+        "Give it to an e-waste collector"
+      ]
+    },
+    "toy": {
+      "stream": "dry",
+      "steps": [
+        "Give working toys away",
+        "A toy with no battery or wiring goes in dry waste"
+      ]
+    },
+    "toothbrush": {
+      "stream": "dry",
+      "steps": [
+        "A manual toothbrush goes in dry waste"
+      ]
+    }
+  },
+  "batteryAdvice": [
+    "Keep it out of the wet and dry waste bins.",
+    "Loose battery: hand it to your waste collector separately, as special care waste, or take it to a battery collection point.",
+    "Battery behind a cover: take it out, then hand over the battery and the device separately.",
+    "Battery sealed inside: never cut or force it open. Give the whole device to an e-waste collector.",
+    "Tape over the metal ends of loose batteries, and keep them dry until you drop them off."
+  ],
+  "danger": "If a battery is swollen, hot, leaking or smoking, do not touch it. Move people away and call 112 (or the fire service on 101).",
+  "noCollector": [
+    "Ask your city or town office for its special care drop-off centre. India's 2026 rules tell cities to set one up for every 5 square kilometres.",
+    "Ask the brand. Samsung and Xiaomi offer free e-waste pick-up in India, and other brands have their own programmes. Search for the brand name and 'e-waste India'.",
+    "Ask a mobile repair or electronics shop nearby if it accepts old batteries.",
+    "Until then, keep it at home in a cool, dry place, away from heat and children. Check it now and then for swelling or leaks. Never burn or bury it."
+  ]
+}

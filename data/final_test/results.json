@@ -1,0 +1,229 @@
+{
+ "all|0|A photo only": {
+  "missed": 1,
+  "batteries": 56,
+  "alarms": 44,
+  "clean": 82,
+  "questions": 0
+ },
+ "all|0|B questions only": {
+  "missed": 10,
+  "batteries": 56,
+  "alarms": 0,
+  "clean": 82,
+  "questions": 3
+ },
+ "all|0|C photo + fixed questions": {
+  "missed": 4,
+  "batteries": 56,
+  "alarms": 0,
+  "clean": 82,
+  "questions": 3
+ },
+ "all|0|D photo + smart questions": {
+  "missed": 4,
+  "batteries": 56,
+  "alarms": 0,
+  "clean": 82,
+  "questions": 0.9202898550724637
+ },
+ "all|0|Complete system (with final check)": {
+  "missed": 4,
+  "batteries": 56,
+  "alarms": 0,
+  "clean": 82,
+  "questions": 0.9202898550724637
+ },
+ "all|0.1|A photo only": {
+  "missed": 1,
+  "batteries": 56,
+  "alarms": 44,
+  "clean": 82,
+  "questions": 0
+ },
+ "all|0.1|B questions only": {
+  "missed": 8.27,
+  "batteries": 56,
+  "alarms": 22.886,
+  "clean": 82,
+  "questions": 3
+ },
+ "all|0.1|C photo + fixed questions": {
+  "missed": 3.52,
+  "batteries": 56,
+  "alarms": 9.618,
+  "clean": 82,
+  "questions": 3
+ },
+ "all|0.1|D photo + smart questions": {
+  "missed": 4.738,
+  "batteries": 56,
+  "alarms": 5.798,
+  "clean": 82,
+  "questions": 0.9959130434782609
+ },
+ "all|0.1|Complete system (with final check)": {
+  "missed": 3.392,
+  "batteries": 56,
+  "alarms": 13.682,
+  "clean": 82,
+  "questions": 0.9884057971014493
+ },
+ "phone|0|A photo only": {
+  "missed": 0,
+  "batteries": 1,
+  "alarms": 16,
+  "clean": 25,
+  "questions": 0
+ },
+ "phone|0|B questions only": {
+  "missed": 0,
+  "batteries": 1,
+  "alarms": 0,
+  "clean": 25,
+  "questions": 3
+ },
+ "phone|0|C photo + fixed questions": {
+  "missed": 0,
+  "batteries": 1,
+  "alarms": 0,
+  "clean": 25,
+  "questions": 3
+ },
+ "phone|0|D photo + smart questions": {
+  "missed": 0,
+  "batteries": 1,
+  "alarms": 0,
+  "clean": 25,
+  "questions": 1
+ },
+ "phone|0|Complete system (with final check)": {
+  "missed": 0,
+  "batteries": 1,
+  "alarms": 0,
+  "clean": 25,
+  "questions": 1
+ },
+ "phone|0.1|A photo only": {
+  "missed": 0,
+  "batteries": 1,
+  "alarms": 16,
+  "clean": 25,
+  "questions": 0
+ },
+ "phone|0.1|B questions only": {
+  "missed": 0,
+  "batteries": 1,
+  "alarms": 6.954,
+  "clean": 25,
+  "questions": 3
+ },
+ "phone|0.1|C photo + fixed questions": {
+  "missed": 0,
+  "batteries": 1,
+  "alarms": 2.488,
+  "clean": 25,
+  "questions": 3
+ },
+ "phone|0.1|D photo + smart questions": {
+  "missed": 0,
+  "batteries": 1,
+  "alarms": 1.898,
+  "clean": 25,
+  "questions": 1.067846153846154
+ },
+ "phone|0.1|Complete system (with final check)": {
+  "missed": 0,
+  "batteries": 1,
+  "alarms": 4.36,
+  "clean": 25,
+  "questions": 1.0712307692307692
+ },
+ "web|0|A photo only": {
+  "missed": 1,
+  "batteries": 55,
+  "alarms": 28,
+  "clean": 57,
+  "questions": 0
+ },
+ "web|0|B questions only": {
+  "missed": 10,
+  "batteries": 55,
+  "alarms": 0,
+  "clean": 57,
+  "questions": 3
+ },
+ "web|0|C photo + fixed questions": {
+  "missed": 4,
+  "batteries": 55,
+  "alarms": 0,
+  "clean": 57,
+  "questions": 3
+ },
+ "web|0|D photo + smart questions": {
+  "missed": 4,
+  "batteries": 55,
+  "alarms": 0,
+  "clean": 57,
+  "questions": 0.9017857142857143
+ },
+ "web|0|Complete system (with final check)": {
+  "missed": 4,
+  "batteries": 55,
+  "alarms": 0,
+  "clean": 57,
+  "questions": 0.9017857142857143
+ },
+ "web|0.1|A photo only": {
+  "missed": 1,
+  "batteries": 55,
+  "alarms": 28,
+  "clean": 57,
+  "questions": 0
+ },
+ "web|0.1|B questions only": {
+  "missed": 8.294,
+  "batteries": 55,
+  "alarms": 15.902,
+  "clean": 57,
+  "questions": 3
+ },
+ "web|0.1|C photo + fixed questions": {
+  "missed": 3.588,
+  "batteries": 55,
+  "alarms": 7.218,
+  "clean": 57,
+  "questions": 3
+ },
+ "web|0.1|D photo + smart questions": {
+  "missed": 4.686,
+  "batteries": 55,
+  "alarms": 3.85,
+  "clean": 57,
+  "questions": 0.97775
+ },
+ "web|0.1|Complete system (with final check)": {
+  "missed": 3.282,
+  "batteries": 55,
+  "alarms": 9.42,
+  "clean": 57,
+  "questions": 0.9712321428571429
+ },
+ "unknown": {
+  "caught": 12,
+  "n": 20,
+  "searched": 4,
+  "batteries": 11,
+  "missed": 0
+ },
+ "mistakes": [
+  "D photo + smart questions: battery_y02.png MISSED",
+  "Complete system (with final check): battery_y02.png MISSED",
+  "D photo + smart questions: battery_y03.png MISSED",
+  "Complete system (with final check): battery_y03.png MISSED",
+  "D photo + smart questions: battery_y04.png MISSED",
+  "Complete system (with final check): battery_y04.png MISSED",
+  "D photo + smart questions: battery_y08.png MISSED",
+  "Complete system (with final check): battery_y08.png MISSED"
+ ]
+}

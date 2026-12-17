@@ -1,0 +1,30 @@
+{
+ "classes": [
+  "battery",
+  "cardboard",
+  "computer_mouse",
+  "food_waste",
+  "glass",
+  "headphones",
+  "metal",
+  "paper",
+  "plastic",
+  "remote_control",
+  "toothbrush",
+  "toy",
+  "trash"
+ ],
+ "temperature": 1.2629,
+ "size": 224,
+ "mean": [
+  0.485,
+  0.456,
+  0.406
+ ],
+ "std": [
+  0.229,
+  0.224,
+  0.225
+ ],
+ "resize": "shorter side to size, then center crop"
+}

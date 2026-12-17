@@ -1,0 +1,21 @@
+node_modules/
+dist/
+__pycache__/
+.env*
+
+# copied from node_modules by web/scripts/copy-ort.mjs
+web/public/ort/
+
+# photos, zips and checkpoints stay local: too large, and the photos have their own licences
+data/*
+!data/colab/
+!data/final_test/
+data/final_test/*
+!data/final_test/code_used/
+!data/final_test/*.csv
+!data/final_test/*.json
+!data/results_*/
+data/results_*/*
+!data/results_*/*.json
+!data/results_*/confusion.png
+!data/results_*/training.png
