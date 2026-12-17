@@ -91,7 +91,7 @@ The answers to the questions were filled in from the type of object, not collect
 | [web](web) | The website, the question logic, the bin rules and the trained model |
 | [ml](ml) | Scripts that collect photos, train the model and export it |
 | [data](data) | Test results and the Colab training notebook |
-| [docs](docs) | Screenshots and the source files of the project documents |
+| [docs](docs) | Screenshots |
 
 ## Photo sources
 

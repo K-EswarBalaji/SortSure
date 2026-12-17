@@ -22,3 +22,7 @@ data/results_*/*
 
 # project PDFs stay local
 *.pdf
+
+# project documents stay local
+docs/*.html
+docs/build_*_pdf.py
